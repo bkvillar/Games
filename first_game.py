@@ -104,6 +104,8 @@ while running:
             enemies.add(new_enemy)
             all_sprites.add(new_enemy)
 
+    clock = pygame.time.Clock()
+
     # Get the set of keys pressed and checked for user input
     pressed_keys = pygame.key.get_pressed()
 
@@ -127,6 +129,8 @@ while running:
 
     # Update the contents of the display to the screen
     pygame.display.flip()
+
+    clock.tick(30)
 
 #Done!
 pygame.quit()
